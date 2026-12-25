@@ -86,46 +86,46 @@ DOMAIN-SUFFIX,spotifycdn.net
 DOMAIN-SUFFIX,spoti.fi
 
 # --- Koshelek ---
-DOMAIN-SUFFIX,ledger.com,
-DOMAIN-SUFFIX,ledgerwallet.com,
-DOMAIN-SUFFIX,ledger.fr,
+DOMAIN-SUFFIX,ledger.com
+DOMAIN-SUFFIX,ledgerwallet.com
+DOMAIN-SUFFIX,ledger.fr
 DOMAIN-SUFFIX,api.ledgerwallet.com
 
 # --- DIFFERENT ---
-DOMAIN-KEYWORD,lostfilm,PROXY
-DOMAIN-KEYWORD,nnmclub,PROXY
-DOMAIN-SUFFIX,idealista.com,PROXY
-DOMAIN-SUFFIX,realitica.com,PROXY
-DOMAIN-SUFFIX,nekretnine.co.me,PROXY
-DOMAIN-SUFFIX,magnific.com,PROXY
-DOMAIN-SUFFIX,matterport.com,PROXY
-DOMAIN-SUFFIX,marksandspencer.com,PROXY
-DOMAIN-SUFFIX,searates.com,PROXY
-DOMAIN-SUFFIX,paddle.com,PROXY
+DOMAIN-KEYWORD,lostfilm
+DOMAIN-KEYWORD,nnmclub
+DOMAIN-SUFFIX,idealista.com
+DOMAIN-SUFFIX,realitica.com
+DOMAIN-SUFFIX,nekretnine.co.me
+DOMAIN-SUFFIX,magnific.com
+DOMAIN-SUFFIX,matterport.com
+DOMAIN-SUFFIX,marksandspencer.com
+DOMAIN-SUFFIX,searates.com
+DOMAIN-SUFFIX,paddle.com
 
 # --- Copart Split Tunneling ---
-DOMAIN-SUFFIX,copart.com,PROXY
-DOMAIN-SUFFIX,copartimages.com,PROXY
-DOMAIN-SUFFIX,g2copart.com,PROXY
-DOMAIN-SUFFIX,copart.io,PROXY
-DOMAIN-SUFFIX,copart.co.uk,PROXY
-DOMAIN-SUFFIX,copart.de,PROXY
-DOMAIN-SUFFIX,copart.es,PROXY
-DOMAIN-SUFFIX,copart.ca,PROXY
-DOMAIN-SUFFIX,copart.ae,PROXY
-DOMAIN-KEYWORD,copart,PROXY
+DOMAIN-SUFFIX,copart.com
+DOMAIN-SUFFIX,copartimages.com
+DOMAIN-SUFFIX,g2copart.com
+DOMAIN-SUFFIX,copart.io
+DOMAIN-SUFFIX,copart.co.uk
+DOMAIN-SUFFIX,copart.de
+DOMAIN-SUFFIX,copart.es
+DOMAIN-SUFFIX,copart.ca
+DOMAIN-SUFFIX,copart.ae
+DOMAIN-KEYWORD,copart
 # - DOMAIN ZONES -
-DOMAIN-SUFFIX,uk,PROXY
-DOMAIN-SUFFIX,de,PROXY
-DOMAIN-SUFFIX,fr,PROXY
-DOMAIN-SUFFIX,kr,PROXY
-DOMAIN-SUFFIX,nz,PROXY
-DOMAIN-SUFFIX,ca,PROXY
-DOMAIN-SUFFIX,trading,PROXY
-DOMAIN-SUFFIX,ai,PROXY
-DOMAIN-SUFFIX,ge,PROXY
-DOMAIN-SUFFIX,io,PROXY
-DOMAIN-SUFFIX,es,PROXY
+DOMAIN-SUFFIX,uk
+DOMAIN-SUFFIX,de
+DOMAIN-SUFFIX,fr
+DOMAIN-SUFFIX,kr
+DOMAIN-SUFFIX,nz
+DOMAIN-SUFFIX,ca
+DOMAIN-SUFFIX,trading
+DOMAIN-SUFFIX,ai
+DOMAIN-SUFFIX,ge
+DOMAIN-SUFFIX,io
+DOMAIN-SUFFIX,es
 
 # Microsoft
 DOMAIN-SUFFIX,microsoft.com
@@ -208,9 +208,9 @@ DOMAIN-SUFFIX,msecnd.net
 DOMAIN-SUFFIX,s-microsoft.com
 DOMAIN-SUFFIX,akamaized.net
 # Brawl Stars
-DOMAIN-KEYWORD,supercell,PROXY
-DOMAIN-KEYWORD,brawlstars,PROXY
-DOMAIN-SUFFIX,supercell.com,PROXY
-DOMAIN-SUFFIX,brawlstarsgame.com,PROXY
-DOMAIN-SUFFIX,supercellid.com,PROXY
+DOMAIN-KEYWORD,supercell
+DOMAIN-KEYWORD,brawlstars
+DOMAIN-SUFFIX,supercell.com
+DOMAIN-SUFFIX,brawlstarsgame.com
+DOMAIN-SUFFIX,supercellid.com
 
